@@ -1,0 +1,720 @@
+[11:44:12][PluginLoader][WARNING] Plugins directory not found.
+[11:44:12][NATTCore][INFO] NATT CORE initialization done
+Version: 1.7.0 
+Configuration path: https://gitlab.com/ap5vs/test-config/soap-web-service-config/-/raw/main/test-config-7.yaml?ref_type=heads
+Configuration loading mode: FROM URL
+[11:44:12][NATTCore][INFO] Working directory path: C:\Users\Dan\Documents\MEGA\Skola\FAI UTB\Tretak\Vyvoj_sitovych_aplikaci\8_Hodina\SOAP_Web_service
+[11:44:12][NATTCore][INFO] Start loading of the configuration file ...
+[11:44:13][NetworkIO][INFO] Yaml data has been loaded from network location (https://gitlab.com/ap5vs/test-config/soap-web-service-config/-/raw/main/test-config-7.yaml?ref_type=heads)
+[11:44:13][NATTCore][INFO] Configuration loading done
+[11:44:13][NATTCore][INFO] Start building test structure according to the configuration ...
+[11:44:13][NATTCore][INFO] Test structure ...
+[11:44:13][NATTCore][INFO] Test structure building done
+[11:44:13][NATTCore][INFO] Start test executing ...
+[11:44:13][TestReportGenerator][INFO] Extenet reports generated. Final report will be saved to file: test_report.html
+[11:44:13][NATTCore][INFO] Starts execution on the root keyword  ...
+[11:44:13][MessageBuffer][INFO] Message buffer created for module with name: default
+[11:44:13][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar build/libs/book-web-service-0.1.0.jar
+[11:44:13][ProcessManager][INFO] New PID (17656) added to file
+[11:44:13][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 40000 ms
+[11:44:15][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[11:44:15][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '  .   ____          _            __ _ _'
+[11:44:15][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ' /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \'
+[11:44:15][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \'
+[11:44:15][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ' \\/  ___)| |_)| | | | | || (_| |  ) ) ) )'
+[11:44:15][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '  '  |____| .__|_| |_|_| |_\__, | / / / /'
+[11:44:15][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ' =========|_|==============|___/=/_/_/_/'
+[11:44:15][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[11:44:15][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ' :: Spring Boot ::                (v3.4.4)'
+[11:44:15][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[11:44:15][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:15.314+01:00  INFO 17656 --- [book-web-service] [           main] org.example.SOAPBookServiceApplication   : Starting SOAPBookServiceApplication v0.1.0 using Java 25.0.4.1 with PID 17656 (C:\Users\Dan\Documents\MEGA\Skola\FAI UTB\Tretak\Vyvoj_sitovych_aplikaci\8_Hodina\SOAP_Web_service\build\libs\book-web-service-0.1.0.jar started by Dan in C:\Users\Dan\Documents\MEGA\Skola\FAI UTB\Tretak\Vyvoj_sitovych_aplikaci\8_Hodina\SOAP_Web_service)'
+[11:44:15][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:15.321+01:00  INFO 17656 --- [book-web-service] [           main] org.example.SOAPBookServiceApplication   : No active profile set, falling back to 1 default profile: "default"'
+[11:44:16][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:16.423+01:00  INFO 17656 --- [book-web-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.'
+[11:44:16][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:16.538+01:00  INFO 17656 --- [book-web-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 98 ms. Found 2 JPA repository interfaces.'
+[11:44:17][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:17.489+01:00  INFO 17656 --- [book-web-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)'
+[11:44:17][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:17.517+01:00  INFO 17656 --- [book-web-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]'
+[11:44:17][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:17.518+01:00  INFO 17656 --- [book-web-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.39]'
+[11:44:17][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:17.608+01:00  INFO 17656 --- [book-web-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext'
+[11:44:17][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:17.609+01:00  INFO 17656 --- [book-web-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2194 ms'
+[11:44:17][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:17.961+01:00  INFO 17656 --- [book-web-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]'
+[11:44:18][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:18.047+01:00  INFO 17656 --- [book-web-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.11.Final'
+[11:44:18][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:18.102+01:00  INFO 17656 --- [book-web-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled'
+[11:44:18][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:18.570+01:00  INFO 17656 --- [book-web-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer'
+[11:44:18][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:18.632+01:00  INFO 17656 --- [book-web-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...'
+[11:44:18][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:18.961+01:00  INFO 17656 --- [book-web-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:natt user=SA'
+[11:44:18][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:18.964+01:00  INFO 17656 --- [book-web-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.'
+[11:44:19][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:19.028+01:00  WARN 17656 --- [book-web-service] [           main] org.hibernate.dialect.Dialect            : HHH000511: The 2.3.232 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.'
+[11:44:19][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:19.036+01:00  WARN 17656 --- [book-web-service] [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)'
+[11:44:19][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:19.064+01:00  INFO 17656 --- [book-web-service] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:'
+[11:44:19][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']'
+[11:44:19][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	Database driver: undefined/unknown'
+[11:44:19][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	Database version: 2.3.232'
+[11:44:19][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	Autocommit mode: undefined/unknown'
+[11:44:19][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	Isolation level: undefined/unknown'
+[11:44:19][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	Minimum pool size: undefined/unknown'
+[11:44:19][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	Maximum pool size: undefined/unknown'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:20.216+01:00  INFO 17656 --- [book-web-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:20.285+01:00  WARN 17656 --- [book-web-service] [           main] o.h.t.s.i.ExceptionHandlerLoggedImpl     : GenerationTarget encountered exception accepting command : Error executing DDL "create table authors (id bigint not null auto_increment, name varchar(255), surname varchar(255), primary key (id)) engine=InnoDB" via JDBC [Chyba syntaxe v SQL příkazu "create table authors (id bigint not null auto_increment, name varchar(255), surname varchar(255), primary key (id)) engine[*]=InnoDB"; očekáváno "identifier"'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Syntax error in SQL statement "create table authors (id bigint not null auto_increment, name varchar(255), surname varchar(255), primary key (id)) engine[*]=InnoDB"; expected "identifier";]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "create table authors (id bigint not null auto_increment, name varchar(255), surname varchar(255), primary key (id)) engine=InnoDB" via JDBC [Chyba syntaxe v SQL příkazu "create table authors (id bigint not null auto_increment, name varchar(255), surname varchar(255), primary key (id)) engine[*]=InnoDB"; očekáváno "identifier"'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Syntax error in SQL statement "create table authors (id bigint not null auto_increment, name varchar(255), surname varchar(255), primary key (id)) engine[*]=InnoDB"; expected "identifier";]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:94) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlString(AbstractSchemaMigrator.java:576) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlStrings(AbstractSchemaMigrator.java:516) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.createTable(AbstractSchemaMigrator.java:316) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.internal.GroupedSchemaMigratorImpl.performTablesMigration(GroupedSchemaMigratorImpl.java:80) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.performMigration(AbstractSchemaMigrator.java:233) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.doMigration(AbstractSchemaMigrator.java:112) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:280) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$5(SchemaManagementToolCoordinator.java:144) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/java.util.HashMap.forEach(HashMap.java:1430) ~[na:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:141) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:37) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:35) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:324) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:463) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1517) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66) ~[spring-orm-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390) ~[spring-orm-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:419) ~[spring-orm-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:400) ~[spring-orm-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366) ~[spring-orm-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1859) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1808) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:347) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:970) ~[spring-context-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627) ~[spring-context-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.4.4.jar!/:3.4.4]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752) ~[spring-boot-3.4.4.jar!/:3.4.4]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439) ~[spring-boot-3.4.4.jar!/:3.4.4]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) ~[spring-boot-3.4.4.jar!/:3.4.4]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.4.4.jar!/:3.4.4]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.4.4.jar!/:3.4.4]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.example.SOAPBookServiceApplication.main(SOAPBookServiceApplication.java:10) ~[!/:0.1.0]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:102) ~[book-web-service-0.1.0.jar:0.1.0]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:64) ~[book-web-service-0.1.0.jar:0.1.0]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.loader.launch.JarLauncher.main(JarLauncher.java:40) ~[book-web-service-0.1.0.jar:0.1.0]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Caused by: org.h2.jdbc.JdbcSQLSyntaxErrorException: Chyba syntaxe v SQL příkazu "create table authors (id bigint not null auto_increment, name varchar(255), surname varchar(255), primary key (id)) engine[*]=InnoDB"; očekáváno "identifier"'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Syntax error in SQL statement "create table authors (id bigint not null auto_increment, name varchar(255), surname varchar(255), primary key (id)) engine[*]=InnoDB"; expected "identifier"; SQL statement:'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'create table authors (id bigint not null auto_increment, name varchar(255), surname varchar(255), primary key (id)) engine=InnoDB [42001-232]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.message.DbException.getJdbcSQLException(DbException.java:514) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.message.DbException.getSyntaxError(DbException.java:261) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.command.Parser.readIdentifier(Parser.java:5527) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.command.Parser.parseCreateTable(Parser.java:8827) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.command.Parser.parseCreate(Parser.java:6398) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.command.Parser.parsePrepared(Parser.java:645) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.command.Parser.parse(Parser.java:581) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.command.Parser.parse(Parser.java:556) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.command.Parser.prepareCommand(Parser.java:484) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.engine.SessionLocal.prepareLocal(SessionLocal.java:645) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.engine.SessionLocal.prepareCommand(SessionLocal.java:561) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.jdbc.JdbcConnection.prepareCommand(JdbcConnection.java:1164) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.jdbc.JdbcStatement.executeInternal(JdbcStatement.java:245) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.jdbc.JdbcStatement.execute(JdbcStatement.java:231) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.zaxxer.hikari.pool.ProxyStatement.execute(ProxyStatement.java:94) ~[HikariCP-5.1.0.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.zaxxer.hikari.pool.HikariProxyStatement.execute(HikariProxyStatement.java) ~[HikariCP-5.1.0.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:80) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	... 42 common frames omitted'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:20.293+01:00  WARN 17656 --- [book-web-service] [           main] o.h.t.s.i.ExceptionHandlerLoggedImpl     : GenerationTarget encountered exception accepting command : Error executing DDL "create table books (id bigint not null auto_increment, title varchar(255), author_id bigint not null, primary key (id)) engine=InnoDB" via JDBC [Chyba syntaxe v SQL příkazu "create table books (id bigint not null auto_increment, title varchar(255), author_id bigint not null, primary key (id)) engine[*]=InnoDB"; očekáváno "identifier"'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Syntax error in SQL statement "create table books (id bigint not null auto_increment, title varchar(255), author_id bigint not null, primary key (id)) engine[*]=InnoDB"; expected "identifier";]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "create table books (id bigint not null auto_increment, title varchar(255), author_id bigint not null, primary key (id)) engine=InnoDB" via JDBC [Chyba syntaxe v SQL příkazu "create table books (id bigint not null auto_increment, title varchar(255), author_id bigint not null, primary key (id)) engine[*]=InnoDB"; očekáváno "identifier"'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Syntax error in SQL statement "create table books (id bigint not null auto_increment, title varchar(255), author_id bigint not null, primary key (id)) engine[*]=InnoDB"; expected "identifier";]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:94) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlString(AbstractSchemaMigrator.java:576) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlStrings(AbstractSchemaMigrator.java:516) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.createTable(AbstractSchemaMigrator.java:316) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.internal.GroupedSchemaMigratorImpl.performTablesMigration(GroupedSchemaMigratorImpl.java:80) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.performMigration(AbstractSchemaMigrator.java:233) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.doMigration(AbstractSchemaMigrator.java:112) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:280) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$5(SchemaManagementToolCoordinator.java:144) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/java.util.HashMap.forEach(HashMap.java:1430) ~[na:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:141) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:37) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:35) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:324) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:463) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1517) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66) ~[spring-orm-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390) ~[spring-orm-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:419) ~[spring-orm-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:400) ~[spring-orm-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366) ~[spring-orm-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1859) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1808) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:347) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:970) ~[spring-context-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627) ~[spring-context-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.4.4.jar!/:3.4.4]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752) ~[spring-boot-3.4.4.jar!/:3.4.4]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439) ~[spring-boot-3.4.4.jar!/:3.4.4]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) ~[spring-boot-3.4.4.jar!/:3.4.4]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.4.4.jar!/:3.4.4]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.4.4.jar!/:3.4.4]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.example.SOAPBookServiceApplication.main(SOAPBookServiceApplication.java:10) ~[!/:0.1.0]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:102) ~[book-web-service-0.1.0.jar:0.1.0]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:64) ~[book-web-service-0.1.0.jar:0.1.0]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.loader.launch.JarLauncher.main(JarLauncher.java:40) ~[book-web-service-0.1.0.jar:0.1.0]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Caused by: org.h2.jdbc.JdbcSQLSyntaxErrorException: Chyba syntaxe v SQL příkazu "create table books (id bigint not null auto_increment, title varchar(255), author_id bigint not null, primary key (id)) engine[*]=InnoDB"; očekáváno "identifier"'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Syntax error in SQL statement "create table books (id bigint not null auto_increment, title varchar(255), author_id bigint not null, primary key (id)) engine[*]=InnoDB"; expected "identifier"; SQL statement:'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'create table books (id bigint not null auto_increment, title varchar(255), author_id bigint not null, primary key (id)) engine=InnoDB [42001-232]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.message.DbException.getJdbcSQLException(DbException.java:514) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.message.DbException.getSyntaxError(DbException.java:261) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.command.Parser.readIdentifier(Parser.java:5527) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.command.Parser.parseCreateTable(Parser.java:8827) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.command.Parser.parseCreate(Parser.java:6398) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.command.Parser.parsePrepared(Parser.java:645) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.command.Parser.parse(Parser.java:581) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.command.Parser.parse(Parser.java:556) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.command.Parser.prepareCommand(Parser.java:484) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.engine.SessionLocal.prepareLocal(SessionLocal.java:645) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.engine.SessionLocal.prepareCommand(SessionLocal.java:561) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.jdbc.JdbcConnection.prepareCommand(JdbcConnection.java:1164) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.jdbc.JdbcStatement.executeInternal(JdbcStatement.java:245) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.jdbc.JdbcStatement.execute(JdbcStatement.java:231) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.zaxxer.hikari.pool.ProxyStatement.execute(ProxyStatement.java:94) ~[HikariCP-5.1.0.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.zaxxer.hikari.pool.HikariProxyStatement.execute(HikariProxyStatement.java) ~[HikariCP-5.1.0.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:80) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	... 42 common frames omitted'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:20.304+01:00  WARN 17656 --- [book-web-service] [           main] o.h.t.s.i.ExceptionHandlerLoggedImpl     : GenerationTarget encountered exception accepting command : Error executing DDL "alter table books add constraint FKfjixh2vym2cvfj3ufxj91jem7 foreign key (author_id) references authors (id)" via JDBC [Tabulka "BOOKS" nenalezena'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Table "BOOKS" not found;]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "alter table books add constraint FKfjixh2vym2cvfj3ufxj91jem7 foreign key (author_id) references authors (id)" via JDBC [Tabulka "BOOKS" nenalezena'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Table "BOOKS" not found;]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:94) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlString(AbstractSchemaMigrator.java:576) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlStrings(AbstractSchemaMigrator.java:516) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applyForeignKeys(AbstractSchemaMigrator.java:448) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.performMigration(AbstractSchemaMigrator.java:269) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.doMigration(AbstractSchemaMigrator.java:112) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:280) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$5(SchemaManagementToolCoordinator.java:144) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/java.util.HashMap.forEach(HashMap.java:1430) ~[na:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:141) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:37) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:35) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:324) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:463) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1517) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66) ~[spring-orm-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390) ~[spring-orm-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:419) ~[spring-orm-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:400) ~[spring-orm-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366) ~[spring-orm-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1859) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1808) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:347) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207) ~[spring-beans-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:970) ~[spring-context-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627) ~[spring-context-6.2.5.jar!/:6.2.5]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.4.4.jar!/:3.4.4]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752) ~[spring-boot-3.4.4.jar!/:3.4.4]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439) ~[spring-boot-3.4.4.jar!/:3.4.4]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) ~[spring-boot-3.4.4.jar!/:3.4.4]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.4.4.jar!/:3.4.4]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.4.4.jar!/:3.4.4]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.example.SOAPBookServiceApplication.main(SOAPBookServiceApplication.java:10) ~[!/:0.1.0]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:102) ~[book-web-service-0.1.0.jar:0.1.0]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:64) ~[book-web-service-0.1.0.jar:0.1.0]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.loader.launch.JarLauncher.main(JarLauncher.java:40) ~[book-web-service-0.1.0.jar:0.1.0]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Caused by: org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabulka "BOOKS" nenalezena'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Table "BOOKS" not found; SQL statement:'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'alter table books add constraint FKfjixh2vym2cvfj3ufxj91jem7 foreign key (author_id) references authors (id) [42102-232]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.message.DbException.getJdbcSQLException(DbException.java:514) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.message.DbException.get(DbException.java:223) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.message.DbException.get(DbException.java:199) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.command.ddl.AlterTable.update(AlterTable.java:43) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.command.CommandContainer.update(CommandContainer.java:139) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.command.Command.executeUpdate(Command.java:304) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.command.Command.executeUpdate(Command.java:248) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.jdbc.JdbcStatement.executeInternal(JdbcStatement.java:262) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.h2.jdbc.JdbcStatement.execute(JdbcStatement.java:231) ~[h2-2.3.232.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.zaxxer.hikari.pool.ProxyStatement.execute(ProxyStatement.java:94) ~[HikariCP-5.1.0.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.zaxxer.hikari.pool.HikariProxyStatement.execute(HikariProxyStatement.java) ~[HikariCP-5.1.0.jar!/:na]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:80) ~[hibernate-core-6.6.11.Final.jar!/:6.6.11.Final]'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	... 41 common frames omitted'
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[11:44:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:20.315+01:00  INFO 17656 --- [book-web-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default''
+[11:44:21][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:21.183+01:00  INFO 17656 --- [book-web-service] [           main] .w.s.a.s.AnnotationActionEndpointMapping : Supporting [WS-Addressing August 2004, WS-Addressing 1.0]'
+[11:44:21][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:21.466+01:00  WARN 17656 --- [book-web-service] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning'
+[11:44:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:22.074+01:00  INFO 17656 --- [book-web-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/''
+[11:44:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:22.104+01:00  INFO 17656 --- [book-web-service] [           main] org.example.SOAPBookServiceApplication   : Started SOAPBookServiceApplication in 7.486 seconds (process running for 8.319)'
+[11:44:22][WaitUntilKw][INFO] Action triggered from module 'default'
+[11:44:22][NATTContext][INFO] Data has been stored in to the variable 'default-action-msg'. Data value: 2026-12-07T11:44:22.104+01:00  INFO 17656 --- [book-web-service] [           main] org.example.SOAPBookServiceApplication   : Started SOAPBookServiceApplication in 7.486 seconds (process running for 8.319)
+[11:44:22][WaitUntilKw][INFO] Action was invoked. Elapsed time: 8345 ms
+[11:44:22][MessageBuffer][INFO] Message buffer created for module with name: soap-tester
+[11:44:22][LocalHostIO][INFO] Text has been loaded from file (request/request_get_author.xml)
+[11:44:22][NATTContext][INFO] Data has been stored in to the variable 'tmp-get-author'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getAuthorRequest>
+         <lib:authorId>TMP_ID</lib:authorId>
+      </lib:getAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:22][LocalHostIO][INFO] Text has been loaded from file (request/request_create_author.xml)
+[11:44:22][NATTContext][INFO] Data has been stored in to the variable 'tmp-create-author'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createAuthorRequest>
+         <lib:author>
+            <lib:id>TMP_ID</lib:id>
+            <lib:name>TMP_NAME</lib:name>
+            <lib:surname>TMP_SURNAME</lib:surname>
+         </lib:author>
+      </lib:createAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:22][LocalHostIO][INFO] Text has been loaded from file (request/request_delete_author.xml)
+[11:44:22][NATTContext][INFO] Data has been stored in to the variable 'tmp-delete-author'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:deleteAuthorRequest>
+         <lib:authorId>TMP_ID</lib:authorId>
+      </lib:deleteAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:22][LocalHostIO][INFO] Text has been loaded from file (request/request_get_book.xml)
+[11:44:22][NATTContext][INFO] Data has been stored in to the variable 'tmp-get-book'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getBookRequest>
+         <lib:bookId>TMP_ID</lib:bookId>
+      </lib:getBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:22][LocalHostIO][INFO] Text has been loaded from file (request/request_create_book.xml)
+[11:44:22][NATTContext][INFO] Data has been stored in to the variable 'tmp-create-book'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createBookRequest>
+         <lib:book>
+            <lib:id>TMP_ID</lib:id>
+            <lib:title>TMP_TITLE</lib:title>
+            <lib:authorID>TMP_AUTHOR_ID</lib:authorID>
+         </lib:book>
+      </lib:createBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:22][LocalHostIO][INFO] Text has been loaded from file (request/request_update_book.xml)
+[11:44:22][NATTContext][INFO] Data has been stored in to the variable 'tmp-update-book'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:updateBookRequest>
+         <lib:bookId>TMP_ID</lib:bookId>
+         <lib:book>
+            <lib:id>TMP_ID</lib:id>
+            <lib:title>TMP_TITLE</lib:title>
+            <lib:authorID>TMP_AUTHOR_ID</lib:authorID>
+         </lib:book>
+      </lib:updateBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:22][LocalHostIO][INFO] Text has been loaded from file (request/request_delete_book.xml)
+[11:44:22][NATTContext][INFO] Data has been stored in to the variable 'tmp-delete-book'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:deleteBookRequest>
+         <lib:bookId>TMP_ID</lib:bookId>
+      </lib:deleteBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:22][TestSuiteKw][INFO] Test case 'Test vytvoření autora' starts executing now
+[11:44:22][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createAuthorRequest>
+         <lib:author>
+            <lib:id>0</lib:id>
+            <lib:name>George</lib:name>
+            <lib:surname>Orwell</lib:surname>
+         </lib:author>
+      </lib:createAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:22][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[11:44:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:22.329+01:00  INFO 17656 --- [book-web-service] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring MessageDispatcherServlet 'messageDispatcherServlet''
+[11:44:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:22.330+01:00  INFO 17656 --- [book-web-service] [nio-8080-exec-1] o.s.w.t.http.MessageDispatcherServlet    : Initializing Servlet 'messageDispatcherServlet''
+[11:44:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:22.337+01:00  INFO 17656 --- [book-web-service] [nio-8080-exec-1] o.s.ws.soap.saaj.SaajSoapMessageFactory  : Creating SAAJ 1.3 MessageFactory with SOAP 1.1 Protocol'
+[11:44:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:22.361+01:00  INFO 17656 --- [book-web-service] [nio-8080-exec-1] o.s.w.t.http.MessageDispatcherServlet    : Completed initialization in 31 ms'
+[11:44:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:22.605+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 42104, SQLState: 42S04'
+[11:44:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:22.606+01:00 ERROR 17656 --- [book-web-service] [nio-8080-exec-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : Table "AUTHORS" not found (this database is empty); SQL statement:'
+[11:44:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'insert into authors (name,surname) values (?,?) [42104-232]'
+[11:44:22][SOAPTester][WARNING] (soap-tester) HTTP request returned an error status: 500
+[11:44:22][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: 'ERROR: 500'
+[11:44:22][NATTContext][INFO] Data has been stored in to the variable 'id'. Data value: 
+[11:44:22][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getAuthorRequest>
+         <lib:authorId></lib:authorId>
+      </lib:getAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:22][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[11:44:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:22.911+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-2] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-datatype-valid.1.2.1: '' is not a valid value for 'integer'.'
+[11:44:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:22.911+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-2] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-type.3.1.3: The value '' of element 'lib:authorId' is not valid.'
+[11:44:22][SOAPTester][WARNING] (soap-tester) HTTP request returned an error status: 500
+[11:44:22][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: 'ERROR: 500'
+[11:44:22][AssertJsonKw][WARNING] Error parsing JSON: Unrecognized token 'ERROR': was expecting (JSON String, Number, Array, Object or token 'null', 'true' or 'false')
+ at [Source: (String)"ERROR: 500"; line: 1, column: 6]
+[11:44:22][AssertJsonKw][WARNING] Assertion failed. True was expected as the result. Condition: (Expected JSON '{"getAuthorResponse": {"author": {"id": "", "name": "George", "surname": "Orwell"}}}' must be same as the JSON in the variable 'ERROR: 500')
+[11:44:22][TestSuiteKw][ERROR] Test suite 'Testování správy autorů' - Test case 'Test vytvoření autora' failed
+[11:44:23][MessageBuffer][INFO] Message buffer cleared
+[11:44:23][TestSuiteKw][INFO] Test case 'Test vytvoření autora s neplatnými údaji' starts executing now
+[11:44:23][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createAuthorRequest>
+         <lib:author>
+            <lib:id>0</lib:id>
+            <lib:name>Invalid name</lib:name>
+            <lib:surname>Surname</lib:surname>
+         </lib:author>
+      </lib:createAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:23][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[11:44:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:23.598+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-3] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-pattern-valid: Value 'Invalid name' is not facet-valid with respect to pattern '[^\s]+' for type 'SingleWordString'.'
+[11:44:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:23.598+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-3] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-type.3.1.3: The value 'Invalid name' of element 'lib:name' is not valid.'
+[11:44:23][SOAPTester][WARNING] (soap-tester) HTTP request returned an error status: 500
+[11:44:23][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: 'ERROR: 500'
+[11:44:23][TestSuiteKw][INFO] Test suite 'Testování správy autorů' - Test case 'Test vytvoření autora s neplatnými údaji' passed
+[11:44:23][MessageBuffer][INFO] Message buffer cleared
+[11:44:24][TestSuiteKw][INFO] Test case 'Test odstranění autora' starts executing now
+[11:44:24][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createAuthorRequest>
+         <lib:author>
+            <lib:id>0</lib:id>
+            <lib:name>Ernest</lib:name>
+            <lib:surname>Hemingway</lib:surname>
+         </lib:author>
+      </lib:createAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:24][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[11:44:24][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:24.273+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-4] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 42104, SQLState: 42S04'
+[11:44:24][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:24.274+01:00 ERROR 17656 --- [book-web-service] [nio-8080-exec-4] o.h.engine.jdbc.spi.SqlExceptionHelper   : Table "AUTHORS" not found (this database is empty); SQL statement:'
+[11:44:24][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'insert into authors (name,surname) values (?,?) [42104-232]'
+[11:44:24][SOAPTester][WARNING] (soap-tester) HTTP request returned an error status: 500
+[11:44:24][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: 'ERROR: 500'
+[11:44:24][NATTContext][INFO] Data has been stored in to the variable 'id'. Data value: 
+[11:44:24][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:deleteAuthorRequest>
+         <lib:authorId></lib:authorId>
+      </lib:deleteAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:24][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[11:44:24][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:24.294+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-4] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-datatype-valid.1.2.1: '' is not a valid value for 'integer'.'
+[11:44:24][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:24.294+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-4] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-type.3.1.3: The value '' of element 'lib:authorId' is not valid.'
+[11:44:24][SOAPTester][WARNING] (soap-tester) HTTP request returned an error status: 500
+[11:44:24][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: 'ERROR: 500'
+[11:44:24][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getAuthorRequest>
+         <lib:authorId></lib:authorId>
+      </lib:getAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:24][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[11:44:24][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:24.312+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-6] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-datatype-valid.1.2.1: '' is not a valid value for 'integer'.'
+[11:44:24][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:24.312+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-6] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-type.3.1.3: The value '' of element 'lib:authorId' is not valid.'
+[11:44:24][SOAPTester][WARNING] (soap-tester) HTTP request returned an error status: 500
+[11:44:24][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: 'ERROR: 500'
+[11:44:24][TestSuiteKw][INFO] Test suite 'Testování správy autorů' - Test case 'Test odstranění autora' passed
+[11:44:24][MessageBuffer][INFO] Message buffer cleared
+[11:44:25][MessageBuffer][INFO] Message buffer cleared
+[11:44:25][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createAuthorRequest>
+         <lib:author>
+            <lib:id>0</lib:id>
+            <lib:name>George</lib:name>
+            <lib:surname>Orwell</lib:surname>
+         </lib:author>
+      </lib:createAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:25][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[11:44:25][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:25.135+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-7] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 42104, SQLState: 42S04'
+[11:44:25][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:25.135+01:00 ERROR 17656 --- [book-web-service] [nio-8080-exec-7] o.h.engine.jdbc.spi.SqlExceptionHelper   : Table "AUTHORS" not found (this database is empty); SQL statement:'
+[11:44:25][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'insert into authors (name,surname) values (?,?) [42104-232]'
+[11:44:25][SOAPTester][WARNING] (soap-tester) HTTP request returned an error status: 500
+[11:44:25][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: 'ERROR: 500'
+[11:44:25][NATTContext][INFO] Data has been stored in to the variable 'id-author'. Data value: 
+[11:44:25][TestSuiteKw][INFO] Test case 'Test vytvoření knihy' starts executing now
+[11:44:25][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createBookRequest>
+         <lib:book>
+            <lib:id>0</lib:id>
+            <lib:title>Animal Farm</lib:title>
+            <lib:authorID></lib:authorID>
+         </lib:book>
+      </lib:createBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:25][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[11:44:25][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:25.152+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-8] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-datatype-valid.1.2.1: '' is not a valid value for 'integer'.'
+[11:44:25][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:25.152+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-8] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-type.3.1.3: The value '' of element 'lib:authorID' is not valid.'
+[11:44:25][SOAPTester][WARNING] (soap-tester) HTTP request returned an error status: 500
+[11:44:25][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: 'ERROR: 500'
+[11:44:25][NATTContext][INFO] Data has been stored in to the variable 'id-book'. Data value: 
+[11:44:25][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getBookRequest>
+         <lib:bookId></lib:bookId>
+      </lib:getBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:25][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[11:44:25][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:25.169+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-9] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-datatype-valid.1.2.1: '' is not a valid value for 'integer'.'
+[11:44:25][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:25.169+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-9] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-type.3.1.3: The value '' of element 'lib:bookId' is not valid.'
+[11:44:25][SOAPTester][WARNING] (soap-tester) HTTP request returned an error status: 500
+[11:44:25][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: 'ERROR: 500'
+[11:44:25][AssertJsonKw][WARNING] Error parsing JSON: Unrecognized token 'ERROR': was expecting (JSON String, Number, Array, Object or token 'null', 'true' or 'false')
+ at [Source: (String)"ERROR: 500"; line: 1, column: 6]
+[11:44:25][AssertJsonKw][WARNING] Assertion failed. True was expected as the result. Condition: (Expected JSON '{"getBookResponse": {"book": {"id": "", "title": "Animal Farm", "authorID": ""}}}' must be same as the JSON in the variable 'ERROR: 500')
+[11:44:25][TestSuiteKw][ERROR] Test suite 'Testování správy knih' - Test case 'Test vytvoření knihy' failed
+[11:44:25][MessageBuffer][INFO] Message buffer cleared
+[11:44:25][TestSuiteKw][INFO] Test case 'Test vytvoření knihy s neplatným údajem' starts executing now
+[11:44:25][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createBookRequest>
+         <lib:book>
+            <lib:id>0</lib:id>
+            <lib:title></lib:title>
+            <lib:authorID></lib:authorID>
+         </lib:book>
+      </lib:createBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:25][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[11:44:25][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:25.843+01:00  WARN 17656 --- [book-web-service] [io-8080-exec-10] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-pattern-valid: Value '' is not facet-valid with respect to pattern '.*\S.*' for type 'NonEmptyString'.'
+[11:44:25][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:25.843+01:00  WARN 17656 --- [book-web-service] [io-8080-exec-10] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-type.3.1.3: The value '' of element 'lib:title' is not valid.'
+[11:44:25][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:25.843+01:00  WARN 17656 --- [book-web-service] [io-8080-exec-10] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-datatype-valid.1.2.1: '' is not a valid value for 'integer'.'
+[11:44:25][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:25.844+01:00  WARN 17656 --- [book-web-service] [io-8080-exec-10] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-type.3.1.3: The value '' of element 'lib:authorID' is not valid.'
+[11:44:25][SOAPTester][WARNING] (soap-tester) HTTP request returned an error status: 500
+[11:44:25][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: 'ERROR: 500'
+[11:44:25][TestSuiteKw][INFO] Test suite 'Testování správy knih' - Test case 'Test vytvoření knihy s neplatným údajem' passed
+[11:44:26][MessageBuffer][INFO] Message buffer cleared
+[11:44:26][TestSuiteKw][INFO] Test case 'Test změny dat knihy' starts executing now
+[11:44:26][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createBookRequest>
+         <lib:book>
+            <lib:id>0</lib:id>
+            <lib:title>1984</lib:title>
+            <lib:authorID></lib:authorID>
+         </lib:book>
+      </lib:createBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:26][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[11:44:26][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:26.514+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-1] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-datatype-valid.1.2.1: '' is not a valid value for 'integer'.'
+[11:44:26][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:26.515+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-1] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-type.3.1.3: The value '' of element 'lib:authorID' is not valid.'
+[11:44:26][SOAPTester][WARNING] (soap-tester) HTTP request returned an error status: 500
+[11:44:26][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: 'ERROR: 500'
+[11:44:26][NATTContext][INFO] Data has been stored in to the variable 'id-book'. Data value: 
+[11:44:26][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:updateBookRequest>
+         <lib:bookId></lib:bookId>
+         <lib:book>
+            <lib:id></lib:id>
+            <lib:title>The Road to Wigan Pier</lib:title>
+            <lib:authorID></lib:authorID>
+         </lib:book>
+      </lib:updateBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:26][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[11:44:26][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:26.532+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-2] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-datatype-valid.1.2.1: '' is not a valid value for 'integer'.'
+[11:44:26][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:26.532+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-2] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-type.3.1.3: The value '' of element 'lib:bookId' is not valid.'
+[11:44:26][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:26.532+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-2] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-datatype-valid.1.2.1: '' is not a valid value for 'integer'.'
+[11:44:26][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:26.532+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-2] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-type.3.1.3: The value '' of element 'lib:id' is not valid.'
+[11:44:26][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:26.532+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-2] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-datatype-valid.1.2.1: '' is not a valid value for 'integer'.'
+[11:44:26][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:26.533+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-2] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-type.3.1.3: The value '' of element 'lib:authorID' is not valid.'
+[11:44:26][SOAPTester][WARNING] (soap-tester) HTTP request returned an error status: 500
+[11:44:26][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: 'ERROR: 500'
+[11:44:26][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getBookRequest>
+         <lib:bookId></lib:bookId>
+      </lib:getBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:26][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[11:44:26][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:26.550+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-3] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-datatype-valid.1.2.1: '' is not a valid value for 'integer'.'
+[11:44:26][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:26.551+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-3] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-type.3.1.3: The value '' of element 'lib:bookId' is not valid.'
+[11:44:26][SOAPTester][WARNING] (soap-tester) HTTP request returned an error status: 500
+[11:44:26][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: 'ERROR: 500'
+[11:44:26][AssertJsonKw][WARNING] Error parsing JSON: Unrecognized token 'ERROR': was expecting (JSON String, Number, Array, Object or token 'null', 'true' or 'false')
+ at [Source: (String)"ERROR: 500"; line: 1, column: 6]
+[11:44:26][AssertJsonKw][WARNING] Assertion failed. True was expected as the result. Condition: (Expected JSON '{"getBookResponse": {"book": {"id": "", "title": "The Road to Wigan Pier", "authorID": ""}}}' must be same as the JSON in the variable 'ERROR: 500')
+[11:44:26][TestSuiteKw][ERROR] Test suite 'Testování správy knih' - Test case 'Test změny dat knihy' failed
+[11:44:26][MessageBuffer][INFO] Message buffer cleared
+[11:44:27][TestSuiteKw][INFO] Test case 'Test odstranění knihy' starts executing now
+[11:44:27][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createBookRequest>
+         <lib:book>
+            <lib:id>0</lib:id>
+            <lib:title>Down and Out in Paris and London</lib:title>
+            <lib:authorID></lib:authorID>
+         </lib:book>
+      </lib:createBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:27][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[11:44:27][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:27.222+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-5] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-datatype-valid.1.2.1: '' is not a valid value for 'integer'.'
+[11:44:27][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:27.222+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-5] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-type.3.1.3: The value '' of element 'lib:authorID' is not valid.'
+[11:44:27][SOAPTester][WARNING] (soap-tester) HTTP request returned an error status: 500
+[11:44:27][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: 'ERROR: 500'
+[11:44:27][NATTContext][INFO] Data has been stored in to the variable 'id-book'. Data value: 
+[11:44:27][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getBookRequest>
+         <lib:bookId></lib:bookId>
+      </lib:getBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:27][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[11:44:27][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:27.237+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-4] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-datatype-valid.1.2.1: '' is not a valid value for 'integer'.'
+[11:44:27][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:27.238+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-4] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-type.3.1.3: The value '' of element 'lib:bookId' is not valid.'
+[11:44:27][SOAPTester][WARNING] (soap-tester) HTTP request returned an error status: 500
+[11:44:27][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: 'ERROR: 500'
+[11:44:27][AssertJsonKw][WARNING] Error parsing JSON: Unrecognized token 'ERROR': was expecting (JSON String, Number, Array, Object or token 'null', 'true' or 'false')
+ at [Source: (String)"ERROR: 500"; line: 1, column: 6]
+[11:44:27][AssertJsonKw][WARNING] Assertion failed. True was expected as the result. Condition: (Expected JSON '{"getBookResponse": {"book": {"id": "", "title": "Down and Out in Paris and London", "authorID": ""}}}' must be same as the JSON in the variable 'ERROR: 500')
+[11:44:27][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:deleteBookRequest>
+         <lib:bookId></lib:bookId>
+      </lib:deleteBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:27][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[11:44:27][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:27.254+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-6] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-datatype-valid.1.2.1: '' is not a valid value for 'integer'.'
+[11:44:27][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:27.254+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-6] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-type.3.1.3: The value '' of element 'lib:bookId' is not valid.'
+[11:44:27][SOAPTester][WARNING] (soap-tester) HTTP request returned an error status: 500
+[11:44:27][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: 'ERROR: 500'
+[11:44:27][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getBookRequest>
+         <lib:bookId></lib:bookId>
+      </lib:getBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[11:44:27][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[11:44:27][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:27.268+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-7] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-datatype-valid.1.2.1: '' is not a valid value for 'integer'.'
+[11:44:27][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-07T11:44:27.268+01:00  WARN 17656 --- [book-web-service] [nio-8080-exec-7] s.w.s.s.e.i.PayloadValidatingInterceptor : XML validation error on request: cvc-type.3.1.3: The value '' of element 'lib:bookId' is not valid.'
+[11:44:27][SOAPTester][WARNING] (soap-tester) HTTP request returned an error status: 500
+[11:44:27][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: 'ERROR: 500'
+[11:44:27][TestSuiteKw][ERROR] Test suite 'Testování správy knih' - Test case 'Test odstranění knihy' failed
+[11:44:27][MessageBuffer][INFO] Message buffer cleared
+[11:44:28][MessageBuffer][INFO] Message buffer cleared
+[11:44:28][MessageBuffer][INFO] Message buffer cleared
+[11:44:28][ExternalProgramRunner][INFO] (default) Termiting external application
+[11:44:28][ProcessManager][INFO] PID (17656) removed from file
+[11:44:28][ProcessManager][INFO] PID (17656) removed from file
+[11:44:28][SOAPTester][INFO] (soap-tester) SOAP tester [soap-tester] terminated
+[11:44:28][NATTCore][INFO] Test executing finished
+[11:44:28][NATTCore][INFO] Start generating test report
+[11:44:28][ExternalProgramRunner][WARNING] (default) External application ends with error: 1
+[11:44:28][TestReportGenerator][INFO] Report saved to file
+[11:44:28][NATTCore][WARNING] Failed test cases: "Test vytvoření autora", "Test vytvoření knihy", "Test změny dat knihy", "Test odstranění knihy"
+[11:44:28][NATTCore][INFO] Final score: 4,714286
+[11:44:28][NATTCore][ERROR] Testing done. Leaving status: FAILED

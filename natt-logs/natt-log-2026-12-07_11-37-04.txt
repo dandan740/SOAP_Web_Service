@@ -1,0 +1,23 @@
+[11:37:04][PluginLoader][WARNING] Plugins directory not found.
+[11:37:04][NATTCore][INFO] NATT CORE initialization done
+Version: 1.7.0 
+Configuration path: https://gitlab.com/ap5vs/test-config/soap-web-service-config/-/raw/main/test-config-7.yaml?ref_type=heads
+Configuration loading mode: FROM URL
+[11:37:04][NATTCore][INFO] Working directory path: C:\Users\Dan\Documents\MEGA\Skola\FAI UTB\Tretak\Vyvoj_sitovych_aplikaci\8_Hodina\SOAP_Web_service
+[11:37:04][NATTCore][INFO] Start loading of the configuration file ...
+[11:37:05][NetworkIO][INFO] Yaml data has been loaded from network location (https://gitlab.com/ap5vs/test-config/soap-web-service-config/-/raw/main/test-config-7.yaml?ref_type=heads)
+[11:37:05][NATTCore][INFO] Configuration loading done
+[11:37:05][NATTCore][INFO] Start building test structure according to the configuration ...
+[11:37:05][NATTCore][INFO] Test structure ...
+[11:37:05][NATTCore][INFO] Test structure building done
+[11:37:05][NATTCore][INFO] Start test executing ...
+[11:37:05][TestReportGenerator][INFO] Extenet reports generated. Final report will be saved to file: test_report.html
+[11:37:05][NATTCore][INFO] Starts execution on the root keyword  ...
+[11:37:05][MessageBuffer][INFO] Message buffer created for module with name: default
+[11:37:05][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar build/libs/book-web-service-0.1.0.jar
+[11:37:05][ProcessManager][INFO] New PID (5208) added to file
+[11:37:06][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 40000 ms
+[11:37:06][ProcessManager][INFO] PID (5208) removed from file
+[11:37:06][ExternalProgramRunner][WARNING] (default) External application ends with error: 1
+[11:37:06][ExternalProgramRunner][WARNING] (default) Error message from external application: Error: Unable to access jarfile build/libs/book-web-service-0.1.0.jar
+
